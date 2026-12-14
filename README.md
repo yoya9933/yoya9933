@@ -44,6 +44,7 @@ NCKU Hydraulic & Ocean Engineering student building applied AI, data platforms, 
 | 作品 | 說明 | 技術棧 | 入口 |
 | --- | --- | --- | --- |
 | **雀華 · 台灣十六張麻將** | 2.5D 日系動漫風格線上台灣十六張麻將，支援 4 人即時連線、嚦咕嚦咕與牌譜回放。 | TypeScript · PixiJS v8 · React · Cloudflare Workers & Durable Objects | [線上遊玩](https://taiwan-mahjong-online.sean8411.workers.dev/) · [GitHub](https://github.com/yoya9933/taiwan-mahjong-online) |
+| **連珠棋局** | 繁體中文五子棋與圍棋平台，支援人機對戰、線上房間及棋譜覆盤。 | Next.js · React · TypeScript · PostgreSQL | [線上遊玩](https://gomoku-online-gamma.vercel.app) · [GitHub](https://github.com/yoya9933/gomoku-online) |
 | **楚河棋局** | 科技風線上中國象棋與揭棋，支援雙人連線、單機、自訂棋局、棋譜回放與沙盤推演。 | JavaScript · WebSocket · Cloudflare Workers & D1 | [線上遊玩](https://chuhe-xiangqi-online.sean8411.workers.dev/) · [GitHub](https://github.com/yoya9933/chess-online) |
 | **大倉代領服務網站與 CMS** | 實際營運中的股東紀念品代領官網與內容管理後台，讓營運者免寫程式即可更新商品與公告。 | Vue 3 · TypeScript · Supabase · PostgreSQL | [正式站](https://sharegift.tw/) · [GitHub](https://github.com/yoya9933/shareholder-gift-service) |
 | **KinetiQ 肌內效貼布指南** | 個人化肌內效貼布教學與 AR 貼紮引導網頁應用。 | TypeScript · Web App · AR Guidance | [線上體驗](https://kinetiq-muscle-tape-guide.vercel.app) · [GitHub](https://github.com/yoya9933/kinetiq-muscle-tape-guide) |
